@@ -9,6 +9,7 @@ Faz requisição para uma API
 Indica status com LEDs:
 
 🟢 Sucesso (HTTP 200)
+
 🔴 Erro ou sem conexão
 ## Hardware
 * ESP32
